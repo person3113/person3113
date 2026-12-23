@@ -12,7 +12,9 @@
 - 분석에 수십 초가 걸려 요청과 분리했습니다. 도중에 서버가 꺼진 작업은 다시 켜질 때 실패로 바꿔 재시도하게 했습니다.
 - AI가 붙인 근거가 원본에 정말 있는지는 코드로 대조합니다.
 
-Java 25, Spring Boot 4, JPA, PostgreSQL, FastAPI | [서비스](https://app-woowang.miroda.live) | [백엔드 코드](https://github.com/woowangthon/WOOWANGTHON_TEAM_12_BE)
+Java 25, Spring Boot 4, JPA, PostgreSQL, FastAPI
+
+[서비스](https://app-woowang.miroda.live) | [문서](https://github.com/woowangthon/WOOWANGTHON_TEAM_12_ETC) | [백엔드](https://github.com/woowangthon/WOOWANGTHON_TEAM_12_BE) | [AI 서버](https://github.com/woowangthon/WOOWANGTHON_TEAM_12_AI) | [프론트엔드](https://github.com/woowangthon/WOOWANGTHON_TEAM_12_FE)
 
 ### [RecipeMate](https://github.com/person3113/recipemate)
 
